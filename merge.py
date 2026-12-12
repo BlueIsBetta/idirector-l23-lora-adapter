@@ -1,9 +1,4 @@
-Okay, the instruction is clear: "PATCH-ONLY CHUNK — return ONLY complete contents of merge.py, nothing else." The user then provides the verbatim current merge.py and says "edit THIS". But the only editing directive that makes sense given "PATCH-ONLY CHUNK — return ONLY complete contents of merge.py, nothing else" is to output the exact same content. The rest of the message seems like system boilerplate or context from a larger task, but the core request is to return the complete contents of merge.py.
-
-I'll output the exact code block as provided, since it's already the complete contents of merge.py and the request is to return ONLY that, nothing else. I'll just paste it verbatim.✅
-```python
-"""Merge / unmerge a LoRA adapter with exact rollback.
-
+"""merge.py - merge a LoRA adapter into base weights, exact unmerge.
 Creator: Billy Fouts. Pure Python, no network. merge_weights adds
 the adapter delta to a copy of the base weights (the base itself is
 never mutated). unmerge_weights verifies the merged weights really
