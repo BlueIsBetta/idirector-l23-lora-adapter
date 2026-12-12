@@ -65,3 +65,8 @@ frozen base model, no network.
 | train_adapter.py | 3496 | `4851d6926c129a1e7f22e84eb780884894b9c3783112c160ad5555d59821217f` |
 
 Note: this README reproduces the delivered README text above and adds this proof section, so its size/hash differ from the delivered manifest row. The other five files are published exactly as delivered in the app's raw delivery — including the reasoning/fence prefix present in the delivered `merge.py` — matching the delivered manifest.
+
+## Cleanup note (clean1, 2026-12-12)
+
+The reasoning/fence prefix was removed only from `merge.py`. Code and this proof README were otherwise preserved. The cleaned file therefore differs from the delivered manifest hash above.
+
